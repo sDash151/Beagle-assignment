@@ -1,0 +1,57 @@
+body {
+    font-family: Inter, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+
+.container{
+    width: 80%;
+    margin:25px auto;
+    padding: 20px;
+    border: 1px solid black;
+    max-width: 600px;
+}
+
+.images, .Trivia {
+    width: 80%;
+    margin: 0px auto;
+    max-width: 600px;
+    line-height: 1.6;
+    padding: 0px;
+}
+
+.Trivia h1 {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.beagle {
+   font-style: italic;
+   font-weight: bold;
+}
+
+.container a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.images h1{
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.images img {
+    width: 60%;;
+    height: auto;
+}
+
+.images a {
+    display: block;
+    margin-top: 10px;
+    color: black;
+    text-decoration: underline;
+}
+
